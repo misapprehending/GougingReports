@@ -1,0 +1,104 @@
+# National Fuel Compliance Report
+
+Scope: ALL
+Generated: 2026-12-19T01:02:51.965Z
+Confirmed gouges: 2
+Unresolved spikes: 92
+Records in this page: 94
+
+## Alerts
+
+- `2026-12-19T00:41:59+00:00` — SPIKE — qld station 61477995, E10 (E10): 169.2¢/L → 179.2¢/L
+- `2026-12-19T00:30:35+00:00` — SPIKE — nsw station 17828, DSL (Diesel): 225.8¢/L → 238.5¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 906, P95 (Premium 95): 203.4¢/L → 214.9¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 907, P98 (Premium 98): 210.9¢/L → 222.9¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 907, U91 (Unleaded 91): 185.9¢/L → 199.9¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 907, P95 (Premium 95): 203.4¢/L → 214.9¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 907, E10 (E10): 183.9¢/L → 197.9¢/L
+- `2026-12-18T21:22:21+00:00` — SPIKE — nsw station 906, E10 (E10): 183.9¢/L → 197.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 901, P95 (Premium 95): 203.4¢/L → 214.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 901, U91 (Unleaded 91): 185.9¢/L → 199.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 901, P98 (Premium 98): 210.9¢/L → 222.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 903, E10 (E10): 183.9¢/L → 197.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 903, P95 (Premium 95): 203.4¢/L → 214.9¢/L
+- `2026-12-18T21:22:20+00:00` — SPIKE — nsw station 901, E10 (E10): 183.9¢/L → 197.9¢/L
+- `2026-12-18T20:54:56+00:00` — SPIKE — nsw station 20940, PDSL (Premium Diesel): 229.9¢/L → 247.9¢/L
+- `2026-12-18T20:49:53+00:00` — SPIKE — qld station 61477995, P98 (Premium 98): 193.9¢/L → 203.9¢/L
+- `2026-12-18T20:49:53+00:00` — SPIKE — qld station 61477995, PDSL (Premium Diesel): 218.2¢/L → 228.2¢/L
+- `2026-12-18T20:49:53+00:00` — SPIKE — qld station 61477995, U91 (Unleaded 91): 171.2¢/L → 181.2¢/L
+- `2026-12-18T20:49:53+00:00` — SPIKE — qld station 61477995, P95 (Premium 95): 183.9¢/L → 193.9¢/L
+- `2026-12-18T20:31:34.5+00:00` — SPIKE — sa station 61570239, U91 (Unleaded 91): 185.9¢/L → 195.9¢/L
+- `2026-12-18T20:31:34.5+00:00` — SPIKE — sa station 61570239, P98 (Premium 98): 205.9¢/L → 215.9¢/L
+- `2026-12-18T20:15:28.467+00:00` — SPIKE — qld station 61401440, P98 (Premium 98): 186.5¢/L → 196.5¢/L
+- `2026-12-18T20:15:28.467+00:00` — SPIKE — qld station 61401440, PDSL (Premium Diesel): 212.5¢/L → 222.5¢/L
+- `2026-12-18T20:15:28.467+00:00` — SPIKE — qld station 61401440, U91 (Unleaded 91): 166.5¢/L → 176.5¢/L
+- `2026-12-18T20:15:28.467+00:00` — SPIKE — qld station 61401440, E10 (E10): 164.5¢/L → 174.5¢/L
+- `2026-12-18T20:08:07.303+00:00` — SPIKE — qld station 61401492, PDSL (Premium Diesel): 223.3¢/L → 233.3¢/L
+- `2026-12-18T20:08:07.303+00:00` — SPIKE — qld station 61401492, E10 (E10): 169.9¢/L → 179.9¢/L
+- `2026-12-18T20:08:07.303+00:00` — SPIKE — qld station 61401492, U91 (Unleaded 91): 171.9¢/L → 181.9¢/L
+- `2026-12-18T20:08:07.303+00:00` — SPIKE — qld station 61401492, P98 (Premium 98): 189.9¢/L → 199.9¢/L
+- `2026-12-18T20:03:49.407+00:00` — SPIKE — qld station 61402247, E10 (E10): 162.2¢/L → 172.2¢/L
+- `2026-12-18T20:03:49.407+00:00` — SPIKE — qld station 61402247, P98 (Premium 98): 179.2¢/L → 189.2¢/L
+- `2026-12-18T20:03:49.407+00:00` — SPIKE — qld station 61402247, U91 (Unleaded 91): 164.2¢/L → 174.2¢/L
+- `2026-12-18T20:03:49.407+00:00` — SPIKE — qld station 61402247, PDSL (Premium Diesel): 209.9¢/L → 219.9¢/L
+- `2026-12-18T19:57:08.26+00:00` — SPIKE — qld station 61478049, P98 (Premium 98): 194.9¢/L → 204.9¢/L
+- `2026-12-18T19:57:08.26+00:00` — SPIKE — qld station 61478049, E10 (E10): 172.9¢/L → 182.9¢/L
+- `2026-12-18T19:57:08.26+00:00` — SPIKE — qld station 61478049, PDSL (Premium Diesel): 218.8¢/L → 228.8¢/L
+- `2026-12-18T19:57:08.26+00:00` — SPIKE — qld station 61478049, U91 (Unleaded 91): 174.9¢/L → 184.9¢/L
+- `2026-12-18T19:06:49+00:00` — SPIKE — nsw station 2393, E10 (E10): 173.5¢/L → 183.5¢/L
+- `2026-12-18T19:06:49+00:00` — SPIKE — nsw station 2393, U91 (Unleaded 91): 175.5¢/L → 185.5¢/L
+- `2026-12-18T19:06:49+00:00` — SPIKE — nsw station 2393, DSL (Diesel): 224.5¢/L → 234.5¢/L
+- `2026-12-18T18:59:54+00:00` — SPIKE — nsw station 20003, PDSL (Premium Diesel): 228.9¢/L → 238.9¢/L
+- `2026-12-18T18:59:54+00:00` — SPIKE — nsw station 20003, E10 (E10): 179.9¢/L → 189.9¢/L
+- `2026-12-18T18:57:16+00:00` — SPIKE — nsw station 18304, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-18T18:57:16+00:00` — SPIKE — nsw station 18304, E10 (E10): 179.9¢/L → 189.9¢/L
+- `2026-12-18T18:55:05.437+00:00` — SPIKE — qld station 61478220, P95 (Premium 95): 179.2¢/L → 189.2¢/L
+- `2026-12-18T18:55:05.437+00:00` — SPIKE — qld station 61478220, P98 (Premium 98): 189.2¢/L → 199.2¢/L
+- `2026-12-18T18:55:05.437+00:00` — SPIKE — qld station 61478220, PDSL (Premium Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-18T18:55:05.437+00:00` — SPIKE — qld station 61478220, U91 (Unleaded 91): 169.2¢/L → 179.2¢/L
+- `2026-12-18T18:55:05.437+00:00` — SPIKE — qld station 61478220, E10 (E10): 167.2¢/L → 177.2¢/L
+- `2026-12-18T18:34:16+00:00` — SPIKE — nsw station 20556, DSL (Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-18T18:00:02.283+00:00` — SPIKE — wa station hyden-travel-stop-hyden, U91 (Unleaded 91): 225¢/L → 250¢/L
+- `2026-12-18T18:00:02.283+00:00` — SPIKE — wa station cervantes-service-station-cervantes, U91 (Unleaded 91): 224¢/L → 235¢/L
+- `2026-12-18T18:00:02.283+00:00` — SPIKE — wa station cervantes-service-station-cervantes, P98 (Premium 98): 244¢/L → 259¢/L
+- `2026-12-18T18:00:02.283+00:00` — SPIKE — wa station billabong-homestead-hotel-motel-meadow, U91 (Unleaded 91): 199.9¢/L → 211.9¢/L
+- `2026-12-18T16:59:31+00:00` — SPIKE — act station 20090, P98 (Premium 98): 209.9¢/L → 219.9¢/L
+- `2026-12-18T16:59:31+00:00` — SPIKE — act station 20090, E10 (E10): 179.9¢/L → 189.9¢/L
+- `2026-12-18T16:59:31+00:00` — SPIKE — act station 20090, PDSL (Premium Diesel): 241.9¢/L → 251.9¢/L
+- `2026-12-18T16:59:31+00:00` — SPIKE — act station 20090, U91 (Unleaded 91): 183.9¢/L → 193.9¢/L
+- `2026-12-18T12:57:26.927+00:00` — SPIKE — qld station 61401938, E10 (E10): 172.9¢/L → 182.9¢/L
+- `2026-12-18T12:57:26.927+00:00` — SPIKE — qld station 61401938, P98 (Premium 98): 195.2¢/L → 205.2¢/L
+- `2026-12-18T12:57:26.927+00:00` — SPIKE — qld station 61401938, U91 (Unleaded 91): 174.9¢/L → 184.9¢/L
+- `2026-12-18T12:57:26.927+00:00` — SPIKE — qld station 61401938, PDSL (Premium Diesel): 219.9¢/L → 229.9¢/L
+- `2026-12-18T12:01:35.307+00:00` — SPIKE — sa station 61501026, U91 (Unleaded 91): 170.9¢/L → 180.9¢/L
+- `2026-12-18T11:38:25.093+00:00` — SPIKE — qld station 61478307, P98 (Premium 98): 193.9¢/L → 203.9¢/L
+- `2026-12-18T11:38:25.093+00:00` — SPIKE — qld station 61478307, PDSL (Premium Diesel): 226.9¢/L → 236.9¢/L
+- `2026-12-18T11:38:25.093+00:00` — SPIKE — qld station 61478307, U91 (Unleaded 91): 171.2¢/L → 181.2¢/L
+- `2026-12-18T11:38:25.093+00:00` — SPIKE — qld station 61478307, P95 (Premium 95): 183.9¢/L → 193.9¢/L
+- `2026-12-18T11:38:25.093+00:00` — SPIKE — qld station 61478307, E10 (E10): 169.2¢/L → 179.2¢/L
+- `2026-12-18T11:12:26.567+00:00` — SPIKE — qld station 61401029, PDSL (Premium Diesel): 231.9¢/L → 245.5¢/L
+- `2026-12-18T11:00:28+00:00` — SPIKE — nsw station 18626, E10 (E10): 179.9¢/L → 189.9¢/L
+- `2026-12-18T11:00:28+00:00` — SPIKE — nsw station 18626, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-18T10:46:35+00:00` — SPIKE — nsw station 18536, PDSL (Premium Diesel): 229.9¢/L → 239.9¢/L
+- `2026-12-18T10:46:35+00:00` — SPIKE — nsw station 18536, E10 (E10): 179.9¢/L → 189.9¢/L
+- `2026-12-18T10:11:38.657+00:00` — GOUGE_CONFIRMED — sa station 61501932, U91 (Unleaded 91): 179.9¢/L → 189.9¢/L
+- `2026-12-18T07:34:59.87+00:00` — SPIKE — qld station 61401931, U91 (Unleaded 91): 169.9¢/L → 185.9¢/L
+- `2026-12-18T07:34:59.87+00:00` — SPIKE — qld station 61401931, P95 (Premium 95): 179.9¢/L → 195.9¢/L
+- `2026-12-18T07:34:59.87+00:00` — SPIKE — qld station 61401931, P98 (Premium 98): 189.9¢/L → 205.9¢/L
+- `2026-12-18T07:34:59.87+00:00` — SPIKE — qld station 61401931, E10 (E10): 167.9¢/L → 183.9¢/L
+- `2026-12-18T07:34:59.87+00:00` — SPIKE — qld station 61401931, PDSL (Premium Diesel): 219.9¢/L → 237.9¢/L
+- `2026-12-18T07:27:25.957+00:00` — SPIKE — qld station 61401763, U91 (Unleaded 91): 169.9¢/L → 188.8¢/L
+- `2026-12-18T07:27:25.957+00:00` — SPIKE — qld station 61401763, P95 (Premium 95): 179.9¢/L → 199.9¢/L
+- `2026-12-18T07:27:25.957+00:00` — SPIKE — qld station 61401763, P98 (Premium 98): 189.9¢/L → 208.8¢/L
+- `2026-12-18T07:27:25.957+00:00` — SPIKE — qld station 61401763, E10 (E10): 167.9¢/L → 184.5¢/L
+- `2026-12-18T07:27:25.957+00:00` — SPIKE — qld station 61401763, PDSL (Premium Diesel): 209.9¢/L → 223.9¢/L
+- `2026-12-18T06:57:14+00:00` — SPIKE — nsw station 20043, U91 (Unleaded 91): 175.9¢/L → 189.9¢/L
+- `2026-12-18T06:57:14+00:00` — SPIKE — nsw station 20043, P98 (Premium 98): 195.9¢/L → 209.9¢/L
+- `2026-12-18T06:57:14+00:00` — SPIKE — nsw station 20043, DSL (Diesel): 219.9¢/L → 232.9¢/L
+- `2026-12-18T04:51:16+00:00` — SPIKE — nsw station 17987, U91 (Unleaded 91): 199.9¢/L → 209.9¢/L
+- `2026-12-18T04:05:13.327+00:00` — SPIKE — qld station 61477937, DSL (Diesel): 229.5¢/L → 249.9¢/L
+- `2026-12-18T04:00:05+00:00` — SPIKE — nsw station 18202, U91 (Unleaded 91): 999¢/L → 184.9¢/L
+- `2026-12-18T03:34:20.98+00:00` — GOUGE_CONFIRMED — qld station 61451705, P98 (Premium 98): 228.5¢/L → 248.5¢/L
+- `2026-12-18T03:20:02.942+00:00` — SPIKE — tas station 20088, P95 (Premium 95): 229.9¢/L → 239.9¢/L
+- `2026-12-18T03:20:02.942+00:00` — SPIKE — tas station 20088, U91 (Unleaded 91): 209.9¢/L → 219.9¢/L
+- `2026-12-18T03:00:26+00:00` — SPIKE — nsw station 746, U91 (Unleaded 91): 112¢/L → 187.5¢/L
